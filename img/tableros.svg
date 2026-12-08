@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="t">
+  <title id="t">Dueño de negocio revisando en una laptop un tablero con ventas por día, productos más vendidos e inventario</title>
+  <rect x="10" y="10" width="540" height="400" rx="32" fill="#E8F0FE"/>
+  <ellipse cx="280" cy="380" rx="210" ry="14" fill="#D3E2FB"/>
+  <!-- laptop -->
+  <rect x="70" y="40" width="420" height="270" rx="16" fill="#0B1226"/>
+  <rect x="84" y="54" width="392" height="242" rx="8" fill="#FFFFFF"/>
+  <rect x="40" y="310" width="480" height="18" rx="9" fill="#1E293B"/>
+  <rect x="230" y="310" width="100" height="8" rx="4" fill="#334155"/>
+  <!-- encabezado del tablero -->
+  <rect x="84" y="54" width="392" height="30" rx="8" fill="#1D4ED8"/>
+  <rect x="84" y="74" width="392" height="10" fill="#1D4ED8"/>
+  <text x="98" y="74" font-family="system-ui, Arial" font-size="13" font-weight="700" fill="#FFFFFF">Ventas e inventario</text>
+  <!-- tarjetas de indicadores -->
+  <rect x="98" y="96" width="112" height="46" rx="8" fill="#E8F0FE"/>
+  <rect x="108" y="106" width="50" height="7" rx="3.5" fill="#64748B"/>
+  <rect x="108" y="120" width="76" height="12" rx="6" fill="#1D4ED8"/>
+  <rect x="224" y="96" width="112" height="46" rx="8" fill="#E8F0FE"/>
+  <rect x="234" y="106" width="50" height="7" rx="3.5" fill="#64748B"/>
+  <rect x="234" y="120" width="64" height="12" rx="6" fill="#0891B2"/>
+  <rect x="350" y="96" width="112" height="46" rx="8" fill="#E8F0FE"/>
+  <rect x="360" y="106" width="50" height="7" rx="3.5" fill="#64748B"/>
+  <rect x="360" y="120" width="84" height="12" rx="6" fill="#1E3A8A"/>
+  <!-- gráfica de barras -->
+  <rect x="98" y="154" width="230" height="128" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <g fill="#3B82F6">
+    <rect x="114" y="226" width="20" height="44" rx="3"/>
+    <rect x="144" y="206" width="20" height="64" rx="3"/>
+    <rect x="174" y="216" width="20" height="54" rx="3"/>
+    <rect x="204" y="190" width="20" height="80" rx="3"/>
+    <rect x="234" y="200" width="20" height="70" rx="3"/>
+  </g>
+  <rect x="264" y="172" width="20" height="98" rx="3" fill="#06B6D4"/>
+  <rect x="294" y="184" width="20" height="86" rx="3" fill="#06B6D4"/>
+  <polyline points="124,214 154,196 184,204 214,180 244,188 274,160 304,170" fill="none" stroke="#1E3A8A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- dona -->
+  <rect x="340" y="154" width="122" height="128" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="401" cy="208" r="34" fill="none" stroke="#E2E8F0" stroke-width="14"/>
+  <circle cx="401" cy="208" r="34" fill="none" stroke="#1D4ED8" stroke-width="14" stroke-dasharray="130 214" transform="rotate(-90 401 208)"/>
+  <circle cx="401" cy="208" r="34" fill="none" stroke="#06B6D4" stroke-width="14" stroke-dasharray="50 214" stroke-dashoffset="-130" transform="rotate(-90 401 208)"/>
+  <rect x="362" y="256" width="78" height="8" rx="4" fill="#94A3B8"/>
+  <!-- persona -->
+  <g transform="translate(410 250)">
+    <path d="M10 110 Q10 72 56 72 Q102 72 102 110 L102 140 L10 140 Z" fill="#1D4ED8"/>
+    <rect x="48" y="56" width="16" height="20" fill="#B37753"/>
+    <circle cx="56" cy="38" r="28" fill="#C68B65"/>
+    <path d="M28 34 Q30 8 56 8 Q84 8 86 34 Q74 20 56 22 Q38 22 28 34 Z" fill="#2B211C"/>
+    <circle cx="47" cy="42" r="3" fill="#0A0A0A"/>
+    <circle cx="65" cy="42" r="3" fill="#0A0A0A"/>
+    <path d="M47 52 Q56 58 65 52" stroke="#0A0A0A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

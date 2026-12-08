@@ -1,15 +1,18 @@
 /* ==========================================================
-   Punto de Venta DLX — lógica de la página
+   DLX Soluciones — lógica de la página
    ========================================================== */
 
-/* ▼▼▼ CAMBIA AQUÍ EL NÚMERO DE WHATSAPP ▼▼▼
+/* ▼▼▼ CAMBIA AQUÍ EL NÚMERO DE WHATSAPP (marcador original: TU_NUMERO_WHATSAPP) ▼▼▼
    Formato: código de país + número, solo dígitos, sin "+", espacios ni guiones.
    Ejemplo para México: "5213312345678" o "523312345678". */
 const WHATSAPP_NUMERO = "525654432608";
 /* ▲▲▲ CAMBIA AQUÍ EL NÚMERO DE WHATSAPP ▲▲▲ */
 
-const MENSAJE_BASE =
-  "Hola, quiero mi semana de prueba gratis de Punto de Venta DLX para mi restaurante.";
+/* Mensajes prellenados (CLAUDE.md, sección 7) */
+const MENSAJES = {
+  prueba: "Hola, quiero mi prueba gratis de 1 semana de Punto de Venta DLX para mi restaurante.",
+  cotizacion: "Hola, quiero platicar de lo que necesita mi negocio. ¿Me pueden cotizar una solución a la medida?"
+};
 
 const numeroLimpio = String(WHATSAPP_NUMERO).replace(/\D/g, "");
 if (!numeroLimpio) {
@@ -17,14 +20,14 @@ if (!numeroLimpio) {
 }
 
 function enlaceWhatsApp(mensaje) {
-  const numero = numeroLimpio;
-  return "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensaje);
+  return "https://wa.me/" + numeroLimpio + "?text=" + encodeURIComponent(mensaje);
 }
 
-/* Todos los botones con data-whatsapp abren WhatsApp con el mensaje prellenado */
+/* Botones con data-whatsapp="prueba" o data-whatsapp="cotizacion" */
 document.querySelectorAll("[data-whatsapp]").forEach(function (boton) {
+  const tipo = boton.getAttribute("data-whatsapp") === "prueba" ? "prueba" : "cotizacion";
   const plan = boton.getAttribute("data-plan");
-  const mensaje = plan ? MENSAJE_BASE + " Me interesa el plan " + plan + "." : MENSAJE_BASE;
+  const mensaje = plan ? MENSAJES[tipo] + " Me interesa el plan " + plan + "." : MENSAJES[tipo];
   boton.setAttribute("href", enlaceWhatsApp(mensaje));
   boton.setAttribute("target", "_blank");
   boton.setAttribute("rel", "noopener");
@@ -35,11 +38,13 @@ const formulario = document.getElementById("form-contacto");
 if (formulario) {
   formulario.addEventListener("submit", function (evento) {
     evento.preventDefault();
+    const elegido = formulario.querySelector('input[name="interes"]:checked');
+    const tipo = elegido && elegido.value === "cotizacion" ? "cotizacion" : "prueba";
     const nombre = formulario.nombre.value.trim();
     const negocio = formulario.negocio.value.trim();
     const ciudad = formulario.ciudad.value.trim();
 
-    let mensaje = MENSAJE_BASE;
+    let mensaje = MENSAJES[tipo];
     const datos = [];
     if (nombre) datos.push("Mi nombre es " + nombre + ".");
     if (negocio) datos.push("Mi negocio se llama " + negocio + ".");
