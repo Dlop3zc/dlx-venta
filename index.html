@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Punto de venta para restaurantes y bares en México | Punto de Venta DLX</title>
-  <meta name="description" content="Punto de Venta DLX: sistema de punto de venta para restaurantes y bares en México. Órdenes sin papel, comandas a cocina en tiempo real, propinas, cuentas divididas y cortes de caja. Funciona sin internet. Prueba 14 días gratis.">
+  <meta name="description" content="Punto de Venta DLX: sistema de punto de venta para restaurantes y bares en México. Órdenes sin papel, comandas a cocina en tiempo real, cobro con propinas y cuentas divididas, y corte de caja. Sigue operando aunque se vaya el internet. Pruébalo una semana gratis.">
   <meta name="theme-color" content="#0A0A0A">
   <link rel="canonical" href="/">
   <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
   <meta property="og:title" content="Punto de Venta DLX · El punto de venta de tu restaurante, sin complicaciones">
-  <meta property="og:description" content="Toma órdenes, manda comandas a cocina y cobra con propinas y cuentas divididas desde el celular, la tablet o la computadora. Incluso sin internet. 14 días gratis.">
+  <meta property="og:description" content="Toma órdenes, manda comandas a cocina y cobra con propinas y cuentas divididas desde el celular, la tablet o la computadora. Pruébalo una semana gratis con tu propio menú.">
   <meta property="og:image" content="img/icono-dlx.png">
 
   <link rel="stylesheet" href="css/styles.css">
@@ -27,11 +27,7 @@
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web (celular, tablet y computadora)",
     "description": "Sistema de punto de venta para restaurantes y bares en México.",
-    "publisher": { "@type": "Organization", "name": "DLX Soluciones" },
-    "offers": [
-      { "@type": "Offer", "name": "Plan Esencial", "price": "499", "priceCurrency": "MXN" },
-      { "@type": "Offer", "name": "Plan Completo", "price": "899", "priceCurrency": "MXN" }
-    ]
+    "publisher": { "@type": "Organization", "name": "DLX Soluciones" }
   }
   </script>
 </head>
@@ -56,11 +52,12 @@
           <li><a href="#funciones">Funciones</a></li>
           <li><a href="#como-funciona">Cómo funciona</a></li>
           <li><a href="#precios">Precios</a></li>
-          <li><a href="#clientes">Clientes</a></li>
+          <!-- Se activa junto con la sección Clientes (ver comentario de esa sección) -->
+          <!-- <li><a href="#clientes">Clientes</a></li> -->
           <li><a href="#preguntas">Preguntas frecuentes</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
-        <a href="#contacto" class="btn btn-primary btn-sm nav-cta" data-whatsapp>Probar 14 días gratis</a>
+        <a href="#contacto" class="btn btn-primary btn-sm nav-cta" data-whatsapp>Probar 1 semana gratis</a>
       </nav>
     </div>
   </header>
@@ -73,15 +70,15 @@
         <div class="hero-copy">
           <p class="eyebrow">Punto de venta para restaurantes y bares en México</p>
           <h1>El punto de venta de tu restaurante, sin complicaciones</h1>
-          <p class="lead">Toma órdenes, manda comandas a cocina en tiempo real y cobra con propinas y cuentas divididas, desde el celular, la tablet o la computadora. Incluso sin internet.</p>
+          <p class="lead">Toma órdenes, manda comandas a cocina en tiempo real y cobra con propinas y cuentas divididas, desde el celular, la tablet o la computadora. Aunque se vaya el internet.</p>
           <div class="hero-actions">
             <a href="#contacto" class="btn btn-primary btn-lg" data-whatsapp>
               <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-whatsapp"></use></svg>
-              Probar 14 días gratis
+              Probar 1 semana gratis
             </a>
             <a href="#precios" class="btn btn-secondary btn-lg">Ver precios</a>
           </div>
-          <p class="hero-note">Sin plazo forzoso · Instalación gratis para los primeros 5 negocios</p>
+          <p class="hero-note">Instalación, capacitación y soporte incluidos · Configuramos tu menú real</p>
         </div>
         <div class="hero-art">
           <img src="img/hero.svg" width="560" height="460" alt="Ilustración de un mesero tomando una orden en el celular mientras la comanda llega a la pantalla de cocina del restaurante" fetchpriority="high">
@@ -104,10 +101,14 @@
           </li>
           <li>
             <span class="problem-icon" aria-hidden="true">✕</span>
+            <p>Se cancelan productos y no sabes quién ni por qué.</p>
+          </li>
+          <li>
+            <span class="problem-icon" aria-hidden="true">✕</span>
             <p>No sabes cuánto vendiste hasta que cuentas la caja a mano.</p>
           </li>
         </ul>
-        <p class="problem-bridge">Con Punto de Venta DLX, cada orden queda registrada, llega clara a cocina y al final del turno haces tu corte de caja en el sistema.</p>
+        <p class="problem-bridge">Con Punto de Venta DLX, cada orden llega clara a cocina, cada cancelación queda registrada y al final del turno haces tu corte de caja en el sistema.</p>
       </div>
     </section>
 
@@ -115,71 +116,107 @@
     <section id="funciones" class="section features" aria-labelledby="titulo-funciones">
       <div class="container">
         <h2 id="titulo-funciones">Todo lo que tu restaurante necesita para operar</h2>
-        <p class="section-intro">Un sistema de punto de venta pensado para restaurantes, bares, cafeterías y negocios de comida.</p>
+        <p class="section-intro">Funciona en celular, tablet y computadora, desde el navegador. No hay que instalar nada.</p>
 
         <div class="feature-grid">
           <article class="feature">
             <div class="feature-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v13h10V5H7zm2 2h6v2H9V7zm0 4h6v2H9v-2zm0 4h4v2H9v-2z"/></svg>
             </div>
-            <h3>Órdenes sin papel</h3>
-            <p>El mesero toma la orden en el celular y llega a cocina al instante.</p>
+            <div>
+              <h3>Órdenes sin papel</h3>
+              <p>El mesero toma la orden en el celular y llega a cocina al instante.</p>
+            </div>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2a8 8 0 1 1 0 16 8 8 0 0 1 0-16zm-1 3v6l5 3 1-1.7-4-2.3V7h-2z"/></svg>
+            </div>
+            <div>
+              <h3>Cocina en orden</h3>
+              <p>Cada comanda muestra cuánto tiempo lleva esperando y se marca como lista con un toque.</p>
+            </div>
           </article>
 
           <article class="feature">
             <div class="feature-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M12 4C7.3 4 3.2 5.9.5 8.9l1.5 1.4C4.3 7.7 8 6 12 6s7.7 1.7 10 4.3l1.5-1.4C20.8 5.9 16.7 4 12 4zm0 4c-3.3 0-6.2 1.4-8.2 3.6l1.5 1.4C6.9 11.2 9.3 10 12 10s5.1 1.2 6.7 3l1.5-1.4C18.2 9.4 15.3 8 12 8zm0 4c-2.1 0-4 .9-5.3 2.4l1.5 1.4c.9-1.1 2.3-1.8 3.8-1.8s2.9.7 3.8 1.8l1.5-1.4C16 12.9 14.1 12 12 12zm0 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>
             </div>
-            <h3>Trabaja sin internet</h3>
-            <p>Meseros y cocina siguen operando y todo se sincroniza al volver la conexión.</p>
+            <div>
+              <h3>Sigue operando sin internet</h3>
+              <p>Meseros y cocina toman órdenes y cobran aunque se caiga la conexión; todo se sincroniza al volver. Solo cancelar productos necesita internet.</p>
+            </div>
           </article>
 
           <article class="feature">
             <div class="feature-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M3 9h18v2h-2v9h-2v-9H7v9H5v-9H3V9zm3-5h12l2 4H4l2-4z"/></svg>
             </div>
-            <h3>Mesas bajo control</h3>
-            <p>Ve qué mesas están abiertas, qué llevan y cuánto falta por cobrar.</p>
+            <div>
+              <h3>Mesas bajo control</h3>
+              <p>Ve qué mesas están libres, cuáles tienen cuenta abierta y cuánto llevan. También cuentas sin mesa, para barra o para llevar.</p>
+            </div>
           </article>
 
           <article class="feature">
             <div class="feature-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M2 6h20v12H2V6zm2 2v8h16V8H4zm8 1.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM5 9h2v2H5V9zm12 4h2v2h-2v-2z"/></svg>
             </div>
-            <h3>Cobro completo</h3>
-            <p>Propinas, cuentas divididas y cortes de caja.</p>
+            <div>
+              <h3>Cobro completo</h3>
+              <p>Efectivo o tarjeta, propinas, cuentas divididas y cálculo de cambio.</p>
+            </div>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 2h6v2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3V2zM6 6v14h12V6H6zm3.3 4.7 1.4-1.4 1.3 1.3 1.3-1.3 1.4 1.4-1.3 1.3 1.3 1.3-1.4 1.4-1.3-1.3-1.3 1.3-1.4-1.4 1.3-1.3-1.3-1.3z"/></svg>
+            </div>
+            <div>
+              <h3>Cancelaciones con control</h3>
+              <p>Cada cancelación queda registrada con motivo, quién y a qué hora. El mesero no puede cancelar lo que cocina ya preparó.</p>
+            </div>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 2h14v20l-3-2-2 2-2-2-2 2-2-2-3 2V2zm2 2v14.3l1-.7 2 2 2-2 2 2 2-2 1 .7V4H7zm2 3h6v2H9V7zm0 4h6v2H9v-2z"/></svg>
+            </div>
+            <div>
+              <h3>Corte de caja claro</h3>
+              <p>Cuadre de efectivo, ventas y propinas por mesero, productos más vendidos y cancelaciones.</p>
+            </div>
           </article>
 
           <article class="feature">
             <div class="feature-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h2v2h-2v-2zm2 2h2v2h-2v-2zm2-2h4v2h-4v-2zm2 4h2v4h-4v-2h2v-2zm-6 2h2v2h-2v-2z"/></svg>
             </div>
-            <h3>Carta por QR</h3>
-            <p>Tus clientes ven el menú desde su celular, sin descargar nada.</p>
+            <div>
+              <h3>Carta por QR</h3>
+              <p>Tus clientes ven el menú desde su celular, sin descargar nada.</p>
+            </div>
           </article>
 
           <article class="feature">
             <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 0 1 5 5v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h1V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v3h6V7a3 3 0 0 0-3-3zm0 10a2 2 0 0 0-1 3.7V19h2v-1.3A2 2 0 0 0 12 14z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-3.3 0-7 1.7-7 4v3h14v-3c0-2.3-3.7-4-7-4zm8-2a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm1 2h-1.1c1.3.9 2.1 2.2 2.1 4v3h4v-3c0-2-2.7-3.6-5-4z"/></svg>
             </div>
-            <h3>Acceso por rol</h3>
-            <p>PIN rápido para meseros y cocina, y acceso del dueño con su correo.</p>
+            <div>
+              <h3>Tu equipo, tus reglas</h3>
+              <p>PIN rápido para meseros y cocina; tú das de alta, cambias el PIN o quitas el acceso al momento.</p>
+            </div>
           </article>
 
           <article class="feature">
             <div class="feature-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4A5.6 5.6 0 0 0 23 9.8C23 5.5 18.1 2 12 2zM6.5 12a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3-4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3 4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg>
             </div>
-            <h3>Tu marca en el plan Completo</h3>
-            <p>Tu logo y tu color en el sistema.</p>
-          </article>
-
-          <article class="feature">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 0h7v7h-7v-7z"/></svg>
+            <div>
+              <h3>Tu marca</h3>
+              <p>Tu logo y tu color en el sistema y en la carta.</p>
             </div>
-            <h3>En el equipo que ya tienes</h3>
-            <p>Funciona en celular, tablet y computadora. Cada negocio ve únicamente sus propios datos.</p>
           </article>
         </div>
       </div>
@@ -198,33 +235,31 @@
           </li>
           <li class="step">
             <span class="step-num" aria-hidden="true">2</span>
-            <h3>Capacitamos a tu equipo en tu restaurante</h3>
-            <p>Meseros, cocina y caja, en persona.</p>
+            <h3>Capacitamos a tu equipo</h3>
+            <p>Meseros, cocina y caja, en tu restaurante.</p>
           </li>
           <li class="step">
             <span class="step-num" aria-hidden="true">3</span>
-            <h3>Empiezas a vender</h3>
-            <p>14 días gratis para probarlo en tu operación real.</p>
+            <h3>Lo pruebas una semana gratis</h3>
+            <p>En tu operación real, con tu propio menú. Si te quedas, sigues igual.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- ===== Oferta de lanzamiento ===== -->
-    <section id="oferta" class="section offer" aria-labelledby="titulo-oferta">
-      <div class="container offer-inner">
-        <p class="offer-badge">Solo para los primeros 5 negocios</p>
-        <h2 id="titulo-oferta">Oferta de lanzamiento</h2>
-        <ul class="offer-list">
-          <li><strong>14 días gratis</strong>, sin compromiso</li>
-          <li><strong>Instalación gratis</strong> (normalmente $1,499 MXN)</li>
-          <li><strong>Primer mes a $299 MXN</strong>, con ese precio congelado durante 12 meses</li>
-          <li><strong>Sin plazo forzoso</strong></li>
-          <li><strong>2 meses gratis</strong> pagando el plan anual</li>
+    <!-- ===== Semana de prueba ===== -->
+    <section id="prueba" class="section trial" aria-labelledby="titulo-prueba">
+      <div class="container">
+        <p class="trial-badge">Semana de prueba gratis</p>
+        <h2 id="titulo-prueba">Pruébalo una semana gratis con tu propio menú</h2>
+        <ul class="trial-list">
+          <li>Configuramos tu negocio real: tu menú, tus mesas y tu personal. No es una demo.</li>
+          <li>Si te quedas, borramos las órdenes de prueba y sigues igual, sin volver a configurar nada.</li>
+          <li>Instalación y capacitación incluidas.</li>
         </ul>
         <a href="#contacto" class="btn btn-primary btn-lg" data-whatsapp>
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-whatsapp"></use></svg>
-          Probar 14 días gratis por WhatsApp
+          Probar 1 semana gratis por WhatsApp
         </a>
       </div>
     </section>
@@ -232,38 +267,87 @@
     <!-- ===== Precios ===== -->
     <section id="precios" class="section pricing" aria-labelledby="titulo-precios">
       <div class="container">
-        <h2 id="titulo-precios">Precios claros, sin sorpresas</h2>
-        <p class="section-intro">Elige el plan que se ajusta a tu negocio.</p>
+        <h2 id="titulo-precios">Elige cómo pagar</h2>
+        <p class="section-intro">Todos los precios son en pesos mexicanos (MXN).</p>
 
         <div class="plans">
           <article class="plan">
-            <h3>Esencial</h3>
-            <p class="price"><span class="amount">$499</span> <span class="period">MXN / mes</span></p>
-            <ul class="plan-list">
-              <li>Hasta 10 mesas</li>
-              <li>Capacitación en tu restaurante, sin costo extra</li>
-              <li>Soporte incluido, sin costo extra</li>
-            </ul>
-            <a href="#contacto" class="btn btn-secondary btn-block" data-whatsapp data-plan="Esencial">Probar 14 días gratis</a>
+            <h3>Contado</h3>
+            <dl class="plan-terms">
+              <div>
+                <dt>Al inicio</dt>
+                <dd><span class="amount">$15,500</span> en un solo pago</dd>
+              </div>
+              <div>
+                <dt>Después</dt>
+                <dd><span class="amount">$1,000</span> al mes</dd>
+              </div>
+            </dl>
+            <p class="plan-condition">Sin plazo mínimo. Cancelas cuando quieras, avisando con 30 días.</p>
+            <a href="#contacto" class="btn btn-secondary btn-block" data-whatsapp data-plan="Contado">Probar 1 semana gratis</a>
           </article>
 
-          <article class="plan plan-featured">
-            <p class="plan-tag">Recomendado</p>
-            <h3>Completo</h3>
-            <p class="price"><span class="amount">$899</span> <span class="period">MXN / mes</span></p>
-            <ul class="plan-list">
-              <li>Mesas ilimitadas</li>
-              <li>Usuarios ilimitados</li>
-              <li>Logo y color de tu marca</li>
-              <li>Soporte prioritario</li>
-              <li>Capacitación en tu restaurante, sin costo extra</li>
-            </ul>
-            <a href="#contacto" class="btn btn-primary btn-block" data-whatsapp data-plan="Completo">Probar 14 días gratis</a>
+          <article class="plan">
+            <h3>En partes</h3>
+            <dl class="plan-terms">
+              <div>
+                <dt>Al inicio</dt>
+                <dd><span class="amount">$5,000</span> de enganche + 3 pagos de $3,500 <span class="plan-total">($15,500 en total)</span></dd>
+              </div>
+              <div>
+                <dt>Después</dt>
+                <dd><span class="amount">$1,000</span> al mes</dd>
+              </div>
+            </dl>
+            <p class="plan-condition">Los $1,000 al mes corren junto con tus 3 pagos. Después los cancelas igual que en Contado, avisando con 30 días.</p>
+            <a href="#contacto" class="btn btn-secondary btn-block" data-whatsapp data-plan="En partes">Probar 1 semana gratis</a>
+          </article>
+
+          <article class="plan">
+            <h3>Mensual</h3>
+            <dl class="plan-terms">
+              <div>
+                <dt>Al inicio</dt>
+                <dd><span class="amount">Sin pago inicial</span></dd>
+              </div>
+              <div>
+                <dt>Después</dt>
+                <dd><span class="amount">$1,900</span> al mes</dd>
+              </div>
+            </dl>
+            <p class="plan-condition plan-condition-strong">Plazo mínimo de 12 meses.</p>
+            <a href="#contacto" class="btn btn-secondary btn-block" data-whatsapp data-plan="Mensual">Probar 1 semana gratis</a>
           </article>
         </div>
 
-        <p class="pricing-included">Ambos planes incluyen capacitación en tu restaurante y soporte, sin costo extra.</p>
-        <p class="pricing-note">Instalación normal: $1,499 MXN, pago único. <strong>Gratis para los primeros 5 negocios.</strong></p>
+        <p class="pricing-included">Mismas funciones en los tres planes. Solo eliges cómo pagar.</p>
+
+        <div class="pricing-details">
+          <div class="pricing-box">
+            <h3>Todos los planes incluyen</h3>
+            <ul class="plan-list">
+              <li>Instalación y capacitación.</li>
+              <li>Carta digital con QR, alimentada del mismo menú.</li>
+              <li>Soporte de 8:00 a 22:00.</li>
+              <li>Actualización de la carta o menú: tú nos mandas los cambios y nosotros los hacemos.</li>
+              <li>Mantenimiento de la app y cambios o nuevos requerimientos.</li>
+              <li>Una semana de prueba gratis.</li>
+            </ul>
+          </div>
+
+          <div class="pricing-box">
+            <h3>¿Qué cubren los $1,000 al mes?</h3>
+            <p>Tu app vive en nuestros servidores, no en un equipo tuyo. Pagas la app una vez y $1,000 al mes la mantienen funcionando, con soporte y tu menú siempre al día. Lo cancelas cuando quieras avisando con 30 días; tus datos no se borran y te los entregamos si los pides.</p>
+            <ul class="plan-list">
+              <li><strong>Contado:</strong> sin plazo mínimo. Cancelas avisando con 30 días.</li>
+              <li><strong>En partes:</strong> no se cancela mientras pagas las 3 mensualidades de $3,500. Después, cancelación libre con 30 días de aviso.</li>
+              <li><strong>Mensual:</strong> plazo mínimo de 12 meses.</li>
+              <li>Si el mantenimiento se cancela o deja de pagarse, la app y la carta dejan de funcionar. Tus datos no se borran.</li>
+              <li>Si quieres volver, se reactiva pagando el mes en curso.</li>
+              <li>Si los pides, te entregamos tus datos: ventas y menú.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -276,28 +360,33 @@
         <div class="support-copy">
           <h2 id="titulo-soporte">No te dejamos solo con el sistema</h2>
           <ul class="check-list">
-            <li>Capacitación presencial en tu restaurante para todo tu equipo, incluida en el precio.</li>
-            <li>Soporte incluido en ambos planes, sin costo extra.</li>
-            <li>En el plan Completo, el soporte es prioritario.</li>
+            <li>Instalación y capacitación para todo tu equipo, incluidas.</li>
+            <li>¿Cambiaste un precio o agregaste un platillo? Nosotros actualizamos tu menú y tu carta.</li>
+            <li>Soporte de 8:00 a 22:00.</li>
+            <li>Mantenimiento de la app y cambios o nuevos requerimientos, incluidos.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- ===== Clientes =====
-      Único cliente autorizado para publicar: SOMA ROOFTOP (CLAUDE.md, sección 6.8).
-      Solo el nombre en texto: sin logo, foto, testimonio ni resultados.
-      Si llega una cita textual autorizada de SOMA ROOFTOP, agrégala tal cual dentro de la tarjeta.
-    -->
+    <!-- ===== Clientes (OCULTA) =====
+      Sección lista pero oculta: se publica solo cuando Daniel confirme que tiene
+      permiso de SOMA ROOFTOP para publicar su nombre (CLAUDE.md, sección 6.8).
+      Para activarla: quita los comentarios de este bloque y del enlace "Clientes" en el menú.
+      Reglas: solo SOMA ROOFTOP, solo el nombre en texto; sin logo, foto, testimonio ni resultados.
+      No decir que es cliente actual ni que "confía". Si llega una cita textual autorizada,
+      agrégala tal cual dentro de la tarjeta.
+
     <section id="clientes" class="section clients" aria-labelledby="titulo-clientes">
       <div class="container container-narrow">
-        <h2 id="titulo-clientes">Ya confían en Punto de Venta DLX</h2>
+        <h2 id="titulo-clientes">Probado en operación real</h2>
         <div class="client-card">
           <p class="client-name">SOMA ROOFTOP</p>
-          <p class="client-label">Cliente de Punto de Venta DLX</p>
+          <p class="client-label">Probó Punto de Venta DLX en su operación</p>
         </div>
       </div>
     </section>
+    -->
 
     <!-- ===== Preguntas frecuentes ===== -->
     <section id="preguntas" class="section faq" aria-labelledby="titulo-faq">
@@ -306,23 +395,43 @@
         <div class="faq-list">
           <details>
             <summary>¿Necesito comprar equipo?</summary>
-            <p>No necesariamente. Funciona en los celulares, tablets y computadoras que ya tienes.</p>
+            <p>No necesariamente. Funciona en los celulares, tablets y computadoras que ya tienes, desde el navegador.</p>
           </details>
           <details>
             <summary>¿Qué pasa si se va el internet?</summary>
-            <p>Sigues trabajando. Meseros y cocina operan sin conexión y todo se sincroniza cuando vuelve.</p>
+            <p>Sigues trabajando. Meseros y cocina toman órdenes, mandan comandas y cobran sin conexión, y todo se sincroniza cuando vuelve. Solo cancelar productos necesita internet.</p>
+          </details>
+          <details>
+            <summary>¿Qué diferencia hay entre los planes?</summary>
+            <p>Ninguna en funciones. Solo cambia la forma de pago: contado, en partes o mensual.</p>
           </details>
           <details>
             <summary>¿Hay plazo forzoso?</summary>
-            <p>No. Puedes cancelar cuando quieras.</p>
+            <p>En Contado no: cancelas el mantenimiento cuando quieras, avisando con 30 días. En En partes, el mantenimiento corre junto con tus 3 pagos y después lo cancelas igual que en Contado. En Mensual, el plazo mínimo es de 12 meses.</p>
+          </details>
+          <details>
+            <summary>¿Para qué son los $1,000 al mes si ya pagué la app?</summary>
+            <p>Mantienen tu app y tu carta funcionando en nuestros servidores, e incluyen soporte, actualizaciones de tu menú y mantenimiento.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa si cancelo?</summary>
+            <p>Tu app y tu carta dejan de funcionar, pero tus datos no se borran. Si los pides, te entregamos tus ventas y tu menú. Si quieres volver, se reactiva pagando el mes en curso.</p>
           </details>
           <details>
             <summary>¿La capacitación tiene costo extra?</summary>
-            <p>No. La capacitación en tu restaurante y el soporte ya van incluidos.</p>
+            <p>No. Instalación, capacitación y soporte ya van incluidos.</p>
+          </details>
+          <details>
+            <summary>¿Quién actualiza mi menú?</summary>
+            <p>Nosotros, sin costo extra. Solo mándanos los cambios por WhatsApp.</p>
+          </details>
+          <details>
+            <summary>¿Cómo funciona la prueba?</summary>
+            <p>Configuramos tu negocio con tu menú real y lo usas una semana gratis. Si te quedas, borramos las órdenes de prueba y sigues igual.</p>
           </details>
           <details>
             <summary>¿Cómo empiezo?</summary>
-            <p>Pide tu prueba por WhatsApp. Tienes 14 días gratis.</p>
+            <p>Pide tu semana de prueba por WhatsApp.</p>
           </details>
         </div>
       </div>
@@ -332,7 +441,7 @@
     <section id="contacto" class="section final-cta" aria-labelledby="titulo-final">
       <div class="container container-narrow">
         <img class="final-icon" src="img/icono-dlx.png" width="88" height="88" loading="lazy" alt="">
-        <h2 id="titulo-final">Prueba Punto de Venta DLX 14 días gratis en tu restaurante</h2>
+        <h2 id="titulo-final">Prueba Punto de Venta DLX una semana gratis en tu restaurante</h2>
         <p class="section-intro">Déjanos tus datos y te abrimos WhatsApp con el mensaje listo. Solo tienes que enviarlo.</p>
 
         <form class="contact-form" id="form-contacto" novalidate>
@@ -351,7 +460,7 @@
           <p class="form-hint">Todos los campos son opcionales.</p>
           <button type="submit" class="btn btn-primary btn-lg btn-block">
             <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-whatsapp"></use></svg>
-            Quiero mi prueba gratis por WhatsApp
+            Quiero mi semana gratis por WhatsApp
           </button>
         </form>
       </div>
@@ -366,9 +475,9 @@
   </footer>
 
   <!-- Botón de WhatsApp fijo (barra inferior en celular, botón flotante en escritorio) -->
-  <a href="#contacto" class="wa-float" data-whatsapp aria-label="Probar 14 días gratis por WhatsApp">
+  <a href="#contacto" class="wa-float" data-whatsapp aria-label="Probar 1 semana gratis por WhatsApp">
     <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-whatsapp"></use></svg>
-    <span class="wa-float-text">Probar 14 días gratis por WhatsApp</span>
+    <span class="wa-float-text">Probar 1 semana gratis<span class="wa-extra"> por WhatsApp</span></span>
   </a>
 
   <!-- Ícono de WhatsApp reutilizable -->

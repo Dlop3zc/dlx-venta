@@ -5,11 +5,11 @@
 /* ▼▼▼ CAMBIA AQUÍ EL NÚMERO DE WHATSAPP ▼▼▼
    Formato: código de país + número, solo dígitos, sin "+", espacios ni guiones.
    Ejemplo para México: "5213312345678" o "523312345678". */
-const WHATSAPP_NUMERO = "525579528734";
+const WHATSAPP_NUMERO = "525654432608";
 /* ▲▲▲ CAMBIA AQUÍ EL NÚMERO DE WHATSAPP ▲▲▲ */
 
 const MENSAJE_BASE =
-  "Hola, quiero mi prueba gratis de 14 días de Punto de Venta DLX para mi restaurante.";
+  "Hola, quiero mi semana de prueba gratis de Punto de Venta DLX para mi restaurante.";
 
 const numeroLimpio = String(WHATSAPP_NUMERO).replace(/\D/g, "");
 if (!numeroLimpio) {

@@ -1,6 +1,6 @@
 # CLAUDE.md — Página web de Punto de Venta DLX
 
-Este archivo es la instrucción completa para crear la página web de ventas de **Punto de Venta DLX**. Léelo entero antes de escribir código y sigue precios, textos y límites tal como están aquí. No inventes funciones, precios ni testimonios. El único cliente que puedes mencionar es el cliente real indicado en la sección 6.8: **SOMA ROOFTOP**.
+Este archivo es la instrucción completa para crear la página web de ventas de **Punto de Venta DLX**. Léelo entero antes de escribir código y sigue precios, textos y límites tal como están aquí. No inventes funciones, precios ni testimonios. El único negocio que puedes mencionar es el indicado en la sección 6.8: **SOMA ROOFTOP**.
 
 ## 1. Objetivo del proyecto
 
@@ -8,7 +8,7 @@ Crear una landing page en español, de una sola página, para vender Punto de Ve
 
 La página tiene un solo objetivo de conversión: que el visitante pida su prueba gratis por WhatsApp.
 
-- CTA principal en toda la página: **Probar 14 días gratis por WhatsApp**
+- CTA principal en toda la página: **Probar 1 semana gratis por WhatsApp**
 - No hay tienda en línea, no hay registro en la página y no hay pago en línea. Todo cierra por WhatsApp.
 - Deja el número de WhatsApp como una sola constante editable al inicio del código, con el marcador `TU_NUMERO_WHATSAPP`, para cambiarlo en un solo lugar.
 
@@ -19,21 +19,29 @@ La página tiene un solo objetivo de conversión: que el visitante pida su prueb
 Datos reales del producto que sí puedes afirmar:
 
 - Es multi-negocio: una sola aplicación para todos los clientes y cada negocio ve únicamente sus propios datos.
-- Funciona en celular, tablet y computadora.
-- Funciona sin internet para meseros y cocina, y se sincroniza al volver la conexión.
-- Acceso por PIN para meseros y cocina, y por correo para el dueño.
-- Incluye menú, mesas, personal, carta pública por código QR y cortes de caja.
-- Maneja órdenes y pagos con propinas y división de cuentas.
-- Envía comandas a cocina en tiempo real.
+- Funciona en celular, tablet y computadora, desde el navegador. No hay que instalar nada.
+- Meseros y cocina pueden seguir tomando órdenes, mandando comandas y cobrando aunque se vaya el internet; todo se sincroniza al volver la conexión. Cancelar productos y entrar por primera vez sí necesitan internet.
+- Acceso con usuario y PIN de 6 dígitos para meseros y cocina, y con correo y contraseña para el dueño.
+- El dueño da de alta a su personal, les cambia el PIN o les quita el acceso al momento.
+- Incluye menú, mesas, personal, carta pública por código QR y corte de caja.
+- Cuentas en mesa y cuentas sin mesa (barra o para llevar).
+- Cobro en efectivo y tarjeta, con propina, cuenta dividida entre varias personas y cálculo de cambio.
+- Comandas a cocina en tiempo real. La pantalla de cocina muestra cuánto tiempo lleva esperando cada comanda y se marca como lista con un toque.
+- Cancelaciones con control: cada cancelación pide un motivo y guarda quién la hizo y a qué hora. El mesero solo puede cancelar lo que cocina todavía no prepara; lo demás solo lo cancela el dueño o encargado.
+- Corte de caja con: ventas, propinas, efectivo y tarjeta; cuadre de efectivo (fondo de caja, efectivo contado y diferencia); ventas y propinas por mesero; productos más vendidos; y lista de cancelaciones.
 - El cliente final puede ver la carta desde un código QR, sin instalar nada.
+- Logo y color de la marca del negocio en el sistema y en la carta.
 
 Lo que el producto **todavía no tiene** y por lo tanto **no debes mencionar como función**:
 
 - Inventario
-- Resúmenes automáticos de ventas diarias o semanales
+- Resúmenes automáticos de ventas diarias o semanales (el corte de caja sí existe, ver arriba)
 - Instalación como app PWA
-- Mover una cuenta de una mesa a otra
+- Mover una cuenta de una mesa a otra, o juntar varias mesas en una cuenta
 - Verificación por SMS o correo
+- Ticket impreso
+- Terminal de tarjeta integrada (el cobro con tarjeta se registra en el sistema; la terminal es la del negocio)
+- Cobro con CoDi (está en desarrollo; no lo anuncies hasta que se indique en este archivo)
 
 Si una sección de diseño parece pedir alguna de esas funciones, cámbiala por una función real de la lista anterior.
 
@@ -44,27 +52,54 @@ Si una sección de diseño parece pedir alguna de esas funciones, cámbiala por 
 - Lenguaje claro, directo y en español de México. Nada de tecnicismos innecesarios.
 - Escribe siempre **dueño** con ñ. Revisa toda la ortografía antes de entregar.
 
-## 4. Precios y oferta — usa estos datos exactos
+## 4. Precios — usa estos datos exactos
 
-### Planes
+El cliente elige una de tres formas de pago. Todos los precios son en pesos mexicanos (MXN). No escribas "más IVA" ni "IVA incluido" hasta que se indique en este archivo.
 
-| Plan | Precio | Incluye |
+| Plan | Al inicio | Después |
 |---|---|---|
-| Esencial | $499 MXN / mes | Hasta 10 mesas |
-| Completo | $899 MXN / mes | Mesas y usuarios ilimitados, logo y color de tu marca, soporte prioritario |
+| **Contado** | $15,500 en un solo pago | $1,000 al mes |
+| **En partes** | $5,000 de enganche + 3 pagos de $3,500 ($15,500 en total) | $1,000 al mes |
+| **Mensual** | Sin pago inicial | $1,900 al mes, con plazo mínimo de 12 meses |
 
-- Instalación normal: **$1,499 MXN, pago único**.
-- La capacitación en el restaurante y el soporte están incluidos en ambos planes, **sin costo extra**. El precio no sube por incluirlos y así debe decirlo la página.
+### Todos los planes incluyen
 
-### Oferta de lanzamiento — solo los primeros 5 negocios
+- Instalación y capacitación.
+- Carta digital con QR, alimentada del mismo menú.
+- Soporte de 8:00 a 22:00.
+- Actualización de la carta o menú: el negocio manda los cambios y nosotros los hacemos.
+- Mantenimiento de la app y cambios o nuevos requerimientos.
+- Una semana de prueba gratis.
 
-- 14 días gratis, sin compromiso
-- Instalación gratis
-- Primer mes a $299 MXN, con ese precio congelado durante 12 meses
-- Sin plazo forzoso
-- 2 meses gratis pagando el plan anual
+Las funciones son las mismas en los tres planes; solo cambia la forma de pago. No inventes límites de mesas o usuarios ni diferencias entre planes.
 
-Muestra la oferta en una sección propia, visible, con contador de lugares simple en texto: "Solo para los primeros 5 negocios". No uses temporizadores falsos ni urgencia inventada.
+### Qué cubren los $1,000 al mes (Contado y En partes) — debe quedar claro
+
+La app de cada negocio vive en nuestros servidores, no en un equipo del cliente. Los $1,000 al mes no son solo soporte: son lo que mantiene la app y la carta funcionando, además del soporte, las actualizaciones del menú y el mantenimiento.
+
+- **Contado:** sin plazo mínimo. Se cancela cuando quiera, avisando con 30 días.
+- **En partes:** los $1,000 al mes no se pueden cancelar mientras siga pagando las 3 mensualidades de $3,500. Después, igual que Contado: cancelación libre con 30 días de aviso.
+- **Mensual:** plazo mínimo de 12 meses.
+- Si el mantenimiento se cancela o deja de pagarse, el negocio se suspende: la app y la carta dejan de funcionar. Sus datos no se borran.
+- Si quiere volver, se reactiva pagando el mes en curso.
+- Si lo pide, le entregamos sus datos (ventas y menú).
+
+Texto sugerido para la página, en tono claro y sin asustar:
+
+> Pagas la app una vez y $1,000 al mes la mantienen funcionando, con soporte y tu menú siempre al día. Lo cancelas cuando quieras avisando con 30 días; tus datos no se borran y te los entregamos si los pides.
+
+### Semana de prueba gratis
+
+- Dura una semana. No escribas "14 días".
+- Se configura el negocio real del cliente (su menú, sus mesas y su personal), no una demo.
+- Si decide quedarse, se borran las órdenes de prueba y sigue trabajando igual, sin empezar de cero.
+- Texto sugerido: "Pruébalo una semana gratis con tu propio menú. Si te quedas, sigues igual sin volver a configurar nada."
+
+### Lo que NO debe aparecer en la página
+
+- Pago anual ni descuentos por pago anual (solo se ofrecen en privado a clientes con tiempo).
+- Ofertas de lanzamiento, lugares limitados, temporizadores o urgencia inventada.
+- "Sin plazo forzoso": el plan Mensual tiene plazo mínimo de 12 meses.
 
 ## 5. Stack y reglas técnicas
 
@@ -78,7 +113,7 @@ Muestra la oferta en una sección propia, visible, con contador de lugares simpl
 
 Mensaje prellenado de WhatsApp sugerido:
 
-> Hola, quiero mi prueba gratis de 14 días de Punto de Venta DLX para mi restaurante.
+> Hola, quiero mi semana de prueba gratis de Punto de Venta DLX para mi restaurante.
 
 ## 6. Estructura de la página y textos base
 
@@ -87,10 +122,10 @@ Usa estos textos como base. Puedes ajustar la redacción para que fluya, pero no
 ### 6.1 Hero
 
 - Titular: **El punto de venta de tu restaurante, sin complicaciones**
-- Subtítulo: Toma órdenes, manda comandas a cocina en tiempo real y cobra con propinas y cuentas divididas, desde el celular, la tablet o la computadora. Incluso sin internet.
-- CTA principal: Probar 14 días gratis
+- Subtítulo: Toma órdenes, manda comandas a cocina en tiempo real y cobra con propinas y cuentas divididas, desde el celular, la tablet o la computadora. Aunque se vaya el internet.
+- CTA principal: Probar 1 semana gratis
 - CTA secundario: Ver precios
-- Nota bajo el CTA: Sin plazo forzoso · Instalación gratis para los primeros 5 negocios
+- Nota bajo el CTA: Instalación, capacitación y soporte incluidos · Configuramos tu menú real
 
 ### 6.2 Problema
 
@@ -98,6 +133,7 @@ Titular: **¿Sigues anotando las órdenes en papel?**
 
 - Las comandas se pierden o cocina no las entiende.
 - Al cobrar, nadie sabe cuánto va de propina ni cómo se divide la cuenta.
+- Se cancelan productos y no sabes quién ni por qué.
 - No sabes cuánto vendiste hasta que cuentas la caja a mano.
 
 ### 6.3 Funciones
@@ -105,63 +141,76 @@ Titular: **¿Sigues anotando las órdenes en papel?**
 Titular: **Todo lo que tu restaurante necesita para operar**
 
 - **Órdenes sin papel:** el mesero toma la orden en el celular y llega a cocina al instante.
-- **Trabaja sin internet:** meseros y cocina siguen operando y todo se sincroniza al volver la conexión.
-- **Mesas bajo control:** ve qué mesas están abiertas, qué llevan y cuánto falta por cobrar.
-- **Cobro completo:** propinas, cuentas divididas y cortes de caja.
+- **Cocina en orden:** cada comanda muestra cuánto tiempo lleva esperando y se marca como lista con un toque.
+- **Sigue operando sin internet:** meseros y cocina toman órdenes y cobran aunque se caiga la conexión; todo se sincroniza al volver.
+- **Mesas bajo control:** ve qué mesas están libres, cuáles tienen cuenta abierta y cuánto llevan.
+- **Cobro completo:** efectivo o tarjeta, propinas, cuentas divididas y cálculo de cambio.
+- **Cancelaciones con control:** cada cancelación queda registrada con motivo, quién y a qué hora. El mesero no puede cancelar lo que cocina ya preparó.
+- **Corte de caja claro:** cuadre de efectivo, ventas y propinas por mesero, productos más vendidos y cancelaciones.
 - **Carta por QR:** tus clientes ven el menú desde su celular, sin descargar nada.
-- **Acceso por rol:** PIN rápido para meseros y cocina, y acceso del dueño con su correo.
-- **Tu marca en el plan Completo:** tu logo y tu color en el sistema.
+- **Tu equipo, tus reglas:** PIN rápido para meseros y cocina; tú das de alta, cambias el PIN o quitas el acceso al momento.
+- **Tu marca:** tu logo y tu color en el sistema y en la carta.
 
 ### 6.4 Cómo funciona
 
 1. **Te lo dejamos instalado:** configuramos tu menú, tus mesas y tu personal.
-2. **Capacitamos a tu equipo en tu restaurante:** meseros, cocina y caja, en persona.
-3. **Empiezas a vender:** 14 días gratis para probarlo en tu operación real.
+2. **Capacitamos a tu equipo:** meseros, cocina y caja, en tu restaurante.
+3. **Lo pruebas una semana gratis:** en tu operación real, con tu propio menú. Si te quedas, sigues igual.
 
 ### 6.5 Precios
 
-Muestra los dos planes de la sección 4 en tarjetas comparables, con el plan Completo marcado como recomendado. Debajo de las tarjetas, repite en una línea:
+Titular: **Elige cómo pagar**
 
-> Ambos planes incluyen capacitación en tu restaurante y soporte, sin costo extra.
+Muestra las tres formas de pago de la sección 4 en tarjetas comparables (Contado, En partes, Mensual), cada una con "Al inicio" y "Después". No marques ninguna como recomendada a menos que se indique en este archivo. Debajo de las tarjetas, muestra la lista "Todos los planes incluyen" de la sección 4 y esta línea:
+
+> Mismas funciones en los tres planes. Solo eliges cómo pagar.
+
+En la tarjeta Mensual escribe claramente: "Plazo mínimo de 12 meses".
 
 ### 6.6 Capacitación y soporte
 
 Titular: **No te dejamos solo con el sistema**
 
-- Capacitación presencial en tu restaurante para todo tu equipo, incluida en el precio.
-- Soporte incluido en ambos planes, sin costo extra.
-- En el plan Completo, el soporte es prioritario.
+- Instalación y capacitación para todo tu equipo, incluidas.
+- ¿Cambiaste un precio o agregaste un platillo? Nosotros actualizamos tu menú y tu carta.
+- Soporte de 8:00 a 22:00.
+- Mantenimiento de la app y cambios o nuevos requerimientos, incluidos.
 
 ### 6.7 Preguntas frecuentes
 
-- **¿Necesito comprar equipo?** No necesariamente. Funciona en los celulares, tablets y computadoras que ya tienes.
-- **¿Qué pasa si se va el internet?** Sigues trabajando. Meseros y cocina operan sin conexión y todo se sincroniza cuando vuelve.
-- **¿Hay plazo forzoso?** No. Puedes cancelar cuando quieras.
-- **¿La capacitación tiene costo extra?** No. La capacitación en tu restaurante y el soporte ya van incluidos.
-- **¿Cómo empiezo?** Pide tu prueba por WhatsApp. Tienes 14 días gratis.
+- **¿Necesito comprar equipo?** No necesariamente. Funciona en los celulares, tablets y computadoras que ya tienes, desde el navegador.
+- **¿Qué pasa si se va el internet?** Sigues trabajando. Meseros y cocina toman órdenes, mandan comandas y cobran sin conexión, y todo se sincroniza cuando vuelve. Solo cancelar productos necesita internet.
+- **¿Qué diferencia hay entre los planes?** Ninguna en funciones. Solo cambia la forma de pago: contado, en partes o mensual.
+- **¿Hay plazo forzoso?** En Contado no: cancelas el mantenimiento cuando quieras, avisando con 30 días. En En partes, el mantenimiento corre junto con tus 3 pagos y después lo cancelas igual que en Contado. En Mensual, el plazo mínimo es de 12 meses.
+- **¿Para qué son los $1,000 al mes si ya pagué la app?** Mantienen tu app y tu carta funcionando en nuestros servidores, e incluyen soporte, actualizaciones de tu menú y mantenimiento.
+- **¿Qué pasa si cancelo?** Tu app y tu carta dejan de funcionar, pero tus datos no se borran. Si los pides, te entregamos tus ventas y tu menú. Si quieres volver, se reactiva pagando el mes en curso.
+- **¿La capacitación tiene costo extra?** No. Instalación, capacitación y soporte ya van incluidos.
+- **¿Quién actualiza mi menú?** Nosotros, sin costo extra. Solo mándanos los cambios por WhatsApp.
+- **¿Cómo funciona la prueba?** Configuramos tu negocio con tu menú real y lo usas una semana gratis. Si te quedas, borramos las órdenes de prueba y sigues igual.
+- **¿Cómo empiezo?** Pide tu semana de prueba por WhatsApp.
 
-No agregues preguntas sobre inventario ni sobre funciones que el producto todavía no tiene.
+No agregues preguntas sobre inventario, pago anual ni funciones que el producto todavía no tiene.
 
-### 6.8 Clientes — ya tuvimos un cliente
+### 6.8 Clientes — operación real
 
-Titular: **Ya confían en Punto de Venta DLX**
+Titular: **Probado en operación real**
 
-Muestra en esta sección, como prueba social real, a nuestro primer cliente:
+Muestra en esta sección, como prueba social real:
 
 - **SOMA ROOFTOP**
 
 Reglas para esta sección:
 
-- Menciona únicamente a SOMA ROOFTOP. Es el único cliente autorizado para publicar.
-- Preséntalo con su nombre en texto, en una tarjeta o banda simple de cliente: "SOMA ROOFTOP — cliente de Punto de Venta DLX".
+- Menciona únicamente a SOMA ROOFTOP y solo cuando Daniel confirme que tiene su permiso para publicar el nombre. Mientras no lo confirme, deja la sección lista pero oculta (comentada en el código).
+- Preséntalo con su nombre en texto, en una tarjeta o banda simple: "SOMA ROOFTOP — probó Punto de Venta DLX en su operación". No digas que es cliente actual ni que "confía" en el producto.
 - No inventes testimonio, cita textual, calificación, logo, foto, cifra de ventas, ahorro, ni resultado que no esté en este archivo. Si no tienes el logo, usa solo el nombre en texto, sin crear un logo falso.
 - No agregues otros nombres de negocios ni listas de clientes.
 - Si en el futuro Daniel entrega una cita textual autorizada de SOMA ROOFTOP, agrégala tal cual, sin reescribirla como si fuera otra cosa.
 
 ### 6.9 CTA final y pie de página
 
-- Titular final: **Prueba Punto de Venta DLX 14 días gratis en tu restaurante**
-- Botón: Quiero mi prueba gratis por WhatsApp
+- Titular final: **Prueba Punto de Venta DLX una semana gratis en tu restaurante**
+- Botón: Quiero mi semana gratis por WhatsApp
 - Pie: Punto de Venta DLX · Un producto de DLX Soluciones · México
 
 No inventes testimonios, logos de clientes, cifras de ventas ni calificaciones. La única prueba social autorizada es SOMA ROOFTOP, según la sección 6.8, presentado solo con su nombre y sin testimonio ni resultados inventados.
@@ -178,14 +227,18 @@ No inventes testimonios, logos de clientes, cifras de ventas ni calificaciones. 
 
 Antes de dar la página por terminada, verifica:
 
-- [ ] Todos los precios coinciden exactamente con la sección 4 de este archivo.
-- [ ] La oferta dice: 14 días gratis, instalación gratis, primer mes $299 MXN congelado 12 meses, solo primeros 5 negocios.
-- [ ] Dice claramente que capacitación y soporte están incluidos sin costo extra.
-- [ ] No aparece ninguna función de la lista de "todavía no tiene".
+- [ ] Todos los precios coinciden exactamente con la sección 4: Contado $15,500 + $1,000/mes; En partes $5,000 + 3 × $3,500 + $1,000/mes; Mensual $1,900/mes con plazo mínimo de 12 meses.
+- [ ] La prueba dice "una semana" en toda la página; no aparece "14 días".
+- [ ] No aparecen pago anual, ofertas de lanzamiento, lugares limitados ni "sin plazo forzoso".
+- [ ] Dice claramente qué incluyen todos los planes (sección 4) y el horario de soporte de 8:00 a 22:00.
+- [ ] Los tres planes tienen las mismas funciones; no hay límites ni diferencias inventadas.
+- [ ] Queda claro que los $1,000 al mes mantienen la app funcionando, que al cancelar se suspende la app y la carta, que los datos no se borran y las reglas de cancelación de cada plan (sección 4).
+- [ ] No aparece ninguna función de la lista de "todavía no tiene", incluido CoDi.
+- [ ] La promesa de funcionar sin internet aclara que cancelar productos sí necesita conexión.
 - [ ] Ortografía revisada, en especial la palabra **dueño**.
 - [ ] Todos los botones de CTA abren WhatsApp con el mensaje prellenado.
 - [ ] La página se ve bien en celular y el botón de WhatsApp siempre está visible.
-- [ ] La sección de clientes menciona únicamente a SOMA ROOFTOP, sin testimonio, logo, foto ni resultados inventados.
+- [ ] La sección de clientes queda oculta hasta que Daniel confirme el permiso de SOMA ROOFTOP, y menciona únicamente a SOMA ROOFTOP, sin testimonio, logo, foto ni resultados inventados.
 - [ ] No hay otros testimonios, logos ni cifras inventadas.
 
 Entrega el código completo y listo para subir, junto con una nota breve de qué archivos creaste y dónde se cambia el número de WhatsApp.
