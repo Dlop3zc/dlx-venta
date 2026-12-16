@@ -382,6 +382,8 @@ fieldset.field { border: 0; padding: 0; }
 .site-footer p { margin: 0; }
 .site-footer .footer-email { margin-top: 8px; }
 .site-footer a { color: inherit; text-decoration: underline; }
+.site-footer .footer-legal { margin-top: 12px; }
+.site-footer .footer-copy { margin-top: 8px; font-size: .85rem; }
 .contact-email { margin-top: 20px; text-align: center; font-size: 1rem; color: var(--color-texto-suave); }
 .contact-email a { font-weight: 600; word-break: break-all; }
 
@@ -434,6 +436,9 @@ fieldset.field { border: 0; padding: 0; }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .support-inner { grid-template-columns: .9fr 1.1fr; gap: 56px; }
 
+  /* Escritorio: espacio al final del pie para que el botón flotante no tape el texto */
+  .site-footer { padding-bottom: 112px; }
+
   /* Escritorio: botón flotante en la esquina */
   .wa-float {
     left: auto; right: 24px; bottom: 24px;
@@ -453,3 +458,18 @@ fieldset.field { border: 0; padding: 0; }
   .main-nav ul { display: flex; gap: 18px; }
   .main-nav li a { padding: 8px 0; border: 0; font-size: .93rem; white-space: nowrap; }
 }
+
+/* ---------- Páginas legales (aviso de privacidad y términos) ---------- */
+.legal-header { background: var(--color-oscuro); padding: 14px 0; }
+.legal-header .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.legal-back { color: #fff; font-weight: 600; }
+.legal { padding: 48px 0 64px; }
+.legal h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); }
+.legal h2 { font-size: 1.3rem; margin-top: 2em; }
+.legal ul { padding-left: 1.2em; margin: 0 0 1em; }
+.legal li { margin-bottom: .4em; }
+.legal .legal-updated { color: var(--color-texto-suave); font-size: .95rem; }
+.legal .pendiente { background: #FEF3C7; padding: 0 4px; border-radius: 4px; }
+.draft-note { background: #FEF3C7; border: 1px solid #F59E0B; border-radius: var(--radio); padding: 14px 18px; margin-bottom: 24px; font-size: .98rem; }
+body.legal-page { padding-bottom: 0; }
+.legal-page .site-footer { padding-bottom: 32px; }
