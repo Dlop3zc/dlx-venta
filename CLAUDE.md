@@ -129,6 +129,9 @@ Todos los planes del punto de venta tienen **las mismas funciones**. Lo único q
 - Rendimiento: imágenes optimizadas, sin librerías pesadas, sin videos que se reproduzcan solos.
 - Accesibilidad básica: contraste suficiente, textos alternativos en imágenes, botones grandes y tocables en móvil.
 - SEO básico en español: título, descripción meta, encabezados en orden y texto pensado para búsquedas como "consultora de tecnología y datos en México", "tableros Power BI ventas e inventarios", "punto de venta para restaurantes" y "sistema para bares en México".
+- Además de la página principal hay dos páginas legales aparte: `aviso-de-privacidad.html` y `terminos.html`. Sus precios y condiciones deben coincidir con la sección 6. Los datos marcados entre corchetes los completa Daniel; no los inventes.
+- Usa URLs absolutas con `https://www.dlxsoluciones.com/` en `canonical`, `og:url`, `og:image` y en el JSON-LD.
+- En escritorio, el pie lleva espacio abajo para que el botón flotante de WhatsApp no tape su texto.
 - Formularios: no crees formulario de registro. Si incluyes un formulario de contacto, debe terminar abriendo WhatsApp con el mensaje prellenado.
 
 Mensajes prellenados de WhatsApp sugeridos:
@@ -268,6 +271,7 @@ No agregues preguntas sobre inventario ni sobre funciones que el punto de venta 
 - Botón principal: Quiero mi prueba gratis por WhatsApp
 - Botón secundario: Pedir una cotización por WhatsApp
 - Pie: DLX Soluciones · Consultora de tecnología y datos · Punto de Venta DLX, un producto de DLX Soluciones · México
+- Debajo del pie: enlaces a **Aviso de privacidad** (`aviso-de-privacidad.html`) y **Términos y condiciones** (`terminos.html`), y la línea "© 2026 DLX Soluciones. Todos los derechos reservados."
 
 No inventes testimonios, logos de clientes, cifras de ventas ni calificaciones. La única prueba social autorizada es SOMA ROOFTOP, según la sección 8.8, presentado solo con su nombre y sin testimonio ni resultados inventados.
 
