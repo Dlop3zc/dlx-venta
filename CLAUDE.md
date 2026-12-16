@@ -253,7 +253,7 @@ Reglas para esta sección:
 
 - **¿Necesito comprar equipo?** No necesariamente. Funciona en los celulares, tablets y computadoras que ya tienes.
 - **¿Qué pasa si se va el internet?** Sigues trabajando. Meseros y cocina operan sin conexión y todo se sincroniza cuando vuelve.
-- **¿Hay plazo forzoso?** Depende del plan: en Contado no hay plazo mínimo y puedes cancelar el mantenimiento con 30 días de aviso; en En partes el mantenimiento no se cancela mientras pagas las 3 mensualidades y después puedes cancelarlo con 30 días de aviso; en Mensual el plazo mínimo es de 12 meses.
+- **¿Hay plazo forzoso?** Depende del plan: en Contado no hay plazo mínimo y puedes cancelar el mantenimiento con 30 días de aviso; en el plan En partes el mantenimiento no se cancela mientras pagas las 3 mensualidades y después puedes cancelarlo con 30 días de aviso; en Mensual el plazo mínimo es de 12 meses.
 - **¿La capacitación tiene costo extra?** No. La instalación, la capacitación en tu restaurante y el soporte de 8:00 a 22:00 ya van incluidos.
 - **¿Cómo empiezo?** Pide tu prueba por WhatsApp. Tienes 1 semana gratis, con tu menú real.
 - **¿Cuánto cuesta un tablero o un sistema a la medida?** Depende de lo que necesite tu negocio. Platicamos por WhatsApp y te cotizamos sin compromiso.
