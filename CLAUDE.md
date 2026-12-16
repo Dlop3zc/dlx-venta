@@ -13,6 +13,7 @@ La página tiene dos objetivos de conversión, ambos por WhatsApp:
 
 - No hay tienda en línea, no hay registro en la página y no hay pago en línea. Todo cierra por WhatsApp.
 - Deja el número de WhatsApp como una sola constante editable al inicio del código, con el marcador `TU_NUMERO_WHATSAPP`, para cambiarlo en un solo lugar.
+- Como alternativa para quien no usa WhatsApp, muestra el correo de contacto **dlopez@dlxsoluciones.com** debajo del formulario de contacto y en el pie de página.
 
 ## 2. Qué es DLX Soluciones
 
@@ -98,7 +99,7 @@ Todos los planes del punto de venta tienen **las mismas funciones**. Lo único q
 |---|---|---|
 | Contado | $15,500 MXN en un solo pago + $1,000 MXN / mes de mantenimiento | Sin plazo mínimo, puedes cancelar el mantenimiento con 30 días de aviso |
 | En partes | $5,000 MXN de enganche + 3 pagos de $3,500 MXN ($15,500 MXN en total) + $1,000 MXN / mes de mantenimiento | Mismo total que Contado, dividido en pagos. El mantenimiento de $1,000 MXN / mes corre junto con los 3 pagos. No se cancela mientras pagas las 3 mensualidades de $3,500 MXN; después, cancelación libre con 30 días de aviso, igual que en Contado |
-| Mensual | $1,900 MXN / mes | Plazo mínimo de 12 meses |
+| Mensual | $1,900 MXN / mes, con el mantenimiento incluido | Plazo mínimo de 12 meses |
 
 ### Incluido en todos los planes
 
@@ -252,7 +253,7 @@ Reglas para esta sección:
 
 - **¿Necesito comprar equipo?** No necesariamente. Funciona en los celulares, tablets y computadoras que ya tienes.
 - **¿Qué pasa si se va el internet?** Sigues trabajando. Meseros y cocina operan sin conexión y todo se sincroniza cuando vuelve.
-- **¿Hay plazo forzoso?** Depende del plan: en Contado no hay plazo mínimo y puedes cancelar el mantenimiento con 30 días de aviso; en Mensual el plazo mínimo es de 12 meses.
+- **¿Hay plazo forzoso?** Depende del plan: en Contado no hay plazo mínimo y puedes cancelar el mantenimiento con 30 días de aviso; en el plan En partes el mantenimiento no se cancela mientras pagas las 3 mensualidades y después puedes cancelarlo con 30 días de aviso; en Mensual el plazo mínimo es de 12 meses.
 - **¿La capacitación tiene costo extra?** No. La instalación, la capacitación en tu restaurante y el soporte de 8:00 a 22:00 ya van incluidos.
 - **¿Cómo empiezo?** Pide tu prueba por WhatsApp. Tienes 1 semana gratis, con tu menú real.
 - **¿Cuánto cuesta un tablero o un sistema a la medida?** Depende de lo que necesite tu negocio. Platicamos por WhatsApp y te cotizamos sin compromiso.
