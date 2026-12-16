@@ -380,6 +380,10 @@ fieldset.field { border: 0; padding: 0; }
 .site-footer { background: var(--color-oscuro); color: var(--color-texto-claro); padding: 32px 0; text-align: center; font-size: .95rem; }
 .site-footer img { width: 240px; height: auto; margin: 0 auto 14px; }
 .site-footer p { margin: 0; }
+.site-footer .footer-email { margin-top: 8px; }
+.site-footer a { color: inherit; text-decoration: underline; }
+.contact-email { margin-top: 20px; text-align: center; font-size: 1rem; color: var(--color-texto-suave); }
+.contact-email a { font-weight: 600; word-break: break-all; }
 
 /* ---------- Botón fijo de WhatsApp ---------- */
 /* Celular: barra inferior a todo lo ancho */
